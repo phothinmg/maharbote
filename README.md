@@ -1,5 +1,7 @@
 # Burmese Astrology Maharbote 
 
+A web application for calculating and exploring Burmese (Myanmar) Maharbote astrology charts.
+
 Live Demo : https://maharbote.vercel.app/
 
 ![co2](https://carbonneutralwebsite.org/api/banner/maharbote.vercel.app/3.24mg/light.svg)
